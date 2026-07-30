@@ -274,4 +274,4 @@ This project is available for portfolio and educational purposes.
 Bachelor's Degree in Computer Engineering and Telecommunications
 
 GitHub: https://github.com/gestama04
-LinkedIn: https://www.linkedin.com/in/bernardosilva04/
+LinkedIn: https://www.linkedin.com/in/eng-bernardo-silva

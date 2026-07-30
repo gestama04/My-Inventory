@@ -79,3 +79,8 @@ yarn-error.*
 
 # @end expo-cli"/android" 
 "/ios" 
+
+.env
+.vscode/
+google-services.json
+node_modules/

@@ -218,24 +218,6 @@ Never commit API keys or private credentials.
 
 ---
 
-# 📸 Screenshots
-
-Screenshots will be added soon.
-
-Suggested screenshots:
-
-- Welcome Screen
-- Login
-- Inventory
-- Add Product
-- AI Recognition
-- Statistics
-- QR Scanner
-- Profile
-- Settings
-
----
-
 # 📚 Academic Project
 
 This application was developed as the **Final Degree Project** for the Bachelor's Degree in **Computer Engineering and Telecommunications**.
